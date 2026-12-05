@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://checking-nasa-regulated-convinced.trycloudflare.com",
-  "url": "https://checking-nasa-regulated-convinced.trycloudflare.com",
-  "updated_at": "05.12.2026 17:37:14",
-  "operation_id": "cloud_8c0ce678b40e",
+  "cloud_url": "https://lonely-operator-exit-gage.trycloudflare.com",
+  "url": "https://lonely-operator-exit-gage.trycloudflare.com",
+  "updated_at": "05.12.2026 17:47:50",
+  "operation_id": "cloud_0eb9a0bc8a1a",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
