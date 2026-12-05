@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://percentage-scene-length-treasure.trycloudflare.com",
-  "url": "https://percentage-scene-length-treasure.trycloudflare.com",
-  "updated_at": "05.12.2026 20:48:37",
-  "operation_id": "cloud_7c71ad65f89d",
+  "cloud_url": "https://productions-sociology-pros-subjects.trycloudflare.com",
+  "url": "https://productions-sociology-pros-subjects.trycloudflare.com",
+  "updated_at": "05.12.2026 20:59:09",
+  "operation_id": "cloud_9ff2e61ab742",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
