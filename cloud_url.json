@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://lonely-operator-exit-gage.trycloudflare.com",
-  "url": "https://lonely-operator-exit-gage.trycloudflare.com",
-  "updated_at": "05.12.2026 17:47:50",
-  "operation_id": "cloud_0eb9a0bc8a1a",
+  "cloud_url": "https://promptly-instrumental-rap-lay.trycloudflare.com",
+  "url": "https://promptly-instrumental-rap-lay.trycloudflare.com",
+  "updated_at": "05.12.2026 18:32:17",
+  "operation_id": "cloud_bbf631922192",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
