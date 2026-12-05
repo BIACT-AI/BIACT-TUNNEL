@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://stakeholders-sociology-garlic-draft.trycloudflare.com",
-  "url": "https://stakeholders-sociology-garlic-draft.trycloudflare.com",
-  "updated_at": "05.12.2026 20:00:54",
-  "operation_id": "cloud_929c72f2dcdd",
+  "cloud_url": "https://percentage-scene-length-treasure.trycloudflare.com",
+  "url": "https://percentage-scene-length-treasure.trycloudflare.com",
+  "updated_at": "05.12.2026 20:48:37",
+  "operation_id": "cloud_7c71ad65f89d",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
