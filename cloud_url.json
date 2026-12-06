@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://metropolitan-elements-sum-widespread.trycloudflare.com",
-  "url": "https://metropolitan-elements-sum-widespread.trycloudflare.com",
-  "updated_at": "06.12.2026 19:07:21",
-  "operation_id": "cloud_6b9975e4ac59",
+  "cloud_url": "https://liz-farm-biz-files.trycloudflare.com",
+  "url": "https://liz-farm-biz-files.trycloudflare.com",
+  "updated_at": "06.12.2026 22:53:20",
+  "operation_id": "cloud_ddf5887f4cfb",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
