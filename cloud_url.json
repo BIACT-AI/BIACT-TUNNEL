@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://targets-wishes-commitments-kilometers.trycloudflare.com",
-  "url": "https://targets-wishes-commitments-kilometers.trycloudflare.com",
-  "updated_at": "06.12.2026 11:56:45",
-  "operation_id": "cloud_b8166255d551",
+  "cloud_url": "https://maps-millennium-cancellation-encryption.trycloudflare.com",
+  "url": "https://maps-millennium-cancellation-encryption.trycloudflare.com",
+  "updated_at": "06.12.2026 15:04:07",
+  "operation_id": "cloud_a656ca8ee49e",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
