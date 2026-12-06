@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://maps-millennium-cancellation-encryption.trycloudflare.com",
-  "url": "https://maps-millennium-cancellation-encryption.trycloudflare.com",
-  "updated_at": "06.12.2026 15:04:07",
-  "operation_id": "cloud_a656ca8ee49e",
+  "cloud_url": "https://rap-venture-trees-pest.trycloudflare.com",
+  "url": "https://rap-venture-trees-pest.trycloudflare.com",
+  "updated_at": "06.12.2026 15:14:57",
+  "operation_id": "cloud_69faa0e22303",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
