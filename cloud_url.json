@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://bow-compounds-entry-classical.trycloudflare.com",
-  "url": "https://bow-compounds-entry-classical.trycloudflare.com",
-  "updated_at": "07.12.2026 16:44:48",
-  "operation_id": "cloud_136ee0f5922c",
+  "cloud_url": "https://syndication-similar-protective-chargers.trycloudflare.com",
+  "url": "https://syndication-similar-protective-chargers.trycloudflare.com",
+  "updated_at": "07.12.2026 17:13:52",
+  "operation_id": "cloud_64587dd22dae",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
