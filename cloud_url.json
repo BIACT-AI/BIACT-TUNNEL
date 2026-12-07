@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://liz-farm-biz-files.trycloudflare.com",
-  "url": "https://liz-farm-biz-files.trycloudflare.com",
-  "updated_at": "06.12.2026 22:53:20",
-  "operation_id": "cloud_ddf5887f4cfb",
+  "cloud_url": "https://bow-compounds-entry-classical.trycloudflare.com",
+  "url": "https://bow-compounds-entry-classical.trycloudflare.com",
+  "updated_at": "07.12.2026 16:44:48",
+  "operation_id": "cloud_136ee0f5922c",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
