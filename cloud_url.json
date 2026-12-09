@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://describes-blog-toll-audio.trycloudflare.com",
-  "url": "https://describes-blog-toll-audio.trycloudflare.com",
-  "updated_at": "09.12.2026 17:57:57",
-  "operation_id": "cloud_1a644ee8276f",
+  "cloud_url": "https://accompanying-suggestions-scanning-dark.trycloudflare.com",
+  "url": "https://accompanying-suggestions-scanning-dark.trycloudflare.com",
+  "updated_at": "09.12.2026 19:41:57",
+  "operation_id": "cloud_1fa3b04936dc",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
