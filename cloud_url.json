@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://officers-adequate-recipients-midnight.trycloudflare.com",
-  "url": "https://officers-adequate-recipients-midnight.trycloudflare.com",
-  "updated_at": "08.12.2026 21:32:53",
-  "operation_id": "cloud_7f8f16116798",
+  "cloud_url": "https://fairy-john-franchise-parish.trycloudflare.com",
+  "url": "https://fairy-john-franchise-parish.trycloudflare.com",
+  "updated_at": "09.12.2026 06:24:26",
+  "operation_id": "cloud_80ba7108ad56",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
