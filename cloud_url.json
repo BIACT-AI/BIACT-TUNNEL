@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://usually-grants-motel-realm.trycloudflare.com",
-  "url": "https://usually-grants-motel-realm.trycloudflare.com",
-  "updated_at": "10.12.2026 17:15:16",
-  "operation_id": "cloud_7db8437b5cb2",
+  "cloud_url": "https://ryan-reasonably-median-fabric.trycloudflare.com",
+  "url": "https://ryan-reasonably-median-fabric.trycloudflare.com",
+  "updated_at": "10.12.2026 22:38:11",
+  "operation_id": "cloud_8ec4173822de",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
