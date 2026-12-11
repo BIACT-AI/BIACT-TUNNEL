@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://meeting-steel-apr-douglas.trycloudflare.com",
-  "url": "https://meeting-steel-apr-douglas.trycloudflare.com",
-  "updated_at": "11.12.2026 17:06:17",
-  "operation_id": "cloud_ed2cdeeee072",
+  "cloud_url": "https://moisture-wrap-emily-private.trycloudflare.com",
+  "url": "https://moisture-wrap-emily-private.trycloudflare.com",
+  "updated_at": "11.12.2026 18:38:08",
+  "operation_id": "cloud_66faa9276baf",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
