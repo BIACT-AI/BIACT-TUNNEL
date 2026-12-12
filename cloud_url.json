@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://alike-annotation-towers-administrative.trycloudflare.com",
-  "url": "https://alike-annotation-towers-administrative.trycloudflare.com",
-  "updated_at": "12.12.2026 20:38:53",
-  "operation_id": "cloud_b9826f8b0d3d",
+  "cloud_url": "https://msie-institutes-points-capitol.trycloudflare.com",
+  "url": "https://msie-institutes-points-capitol.trycloudflare.com",
+  "updated_at": "12.12.2026 21:52:52",
+  "operation_id": "cloud_f15ea3b9f253",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
