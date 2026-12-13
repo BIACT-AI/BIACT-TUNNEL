@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://msie-institutes-points-capitol.trycloudflare.com",
-  "url": "https://msie-institutes-points-capitol.trycloudflare.com",
-  "updated_at": "12.12.2026 21:52:52",
-  "operation_id": "cloud_f15ea3b9f253",
+  "cloud_url": "https://homeless-matrix-annie-explaining.trycloudflare.com",
+  "url": "https://homeless-matrix-annie-explaining.trycloudflare.com",
+  "updated_at": "13.12.2026 10:12:05",
+  "operation_id": "cloud_63503b80720d",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
