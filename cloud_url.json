@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://ozone-alive-inquiries-regions.trycloudflare.com",
-  "url": "https://ozone-alive-inquiries-regions.trycloudflare.com",
-  "updated_at": "17.12.2026 16:41:36",
-  "operation_id": "cloud_83cac5f7a95c",
+  "cloud_url": "https://lifestyle-traveling-endorsed-fda.trycloudflare.com",
+  "url": "https://lifestyle-traveling-endorsed-fda.trycloudflare.com",
+  "updated_at": "18.12.2026 00:24:13",
+  "operation_id": "cloud_194cfa5c71ef",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
