@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://karl-charger-realtors-campaigns.trycloudflare.com",
-  "url": "https://karl-charger-realtors-campaigns.trycloudflare.com",
-  "updated_at": "16.12.2026 23:14:55",
-  "operation_id": "cloud_8a1cba66881b",
+  "cloud_url": "https://ozone-alive-inquiries-regions.trycloudflare.com",
+  "url": "https://ozone-alive-inquiries-regions.trycloudflare.com",
+  "updated_at": "17.12.2026 16:41:36",
+  "operation_id": "cloud_83cac5f7a95c",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
