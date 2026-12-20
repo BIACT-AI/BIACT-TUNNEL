@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://menu-motorcycles-legislation-newton.trycloudflare.com",
-  "url": "https://menu-motorcycles-legislation-newton.trycloudflare.com",
-  "updated_at": "20.12.2026 11:03:01",
-  "operation_id": "cloud_05ae32618983",
+  "cloud_url": "https://browsers-drill-walked-res.trycloudflare.com",
+  "url": "https://browsers-drill-walked-res.trycloudflare.com",
+  "updated_at": "20.12.2026 13:27:36",
+  "operation_id": "cloud_89da246e2eac",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
