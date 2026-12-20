@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://cottages-agents-where-palace.trycloudflare.com",
-  "url": "https://cottages-agents-where-palace.trycloudflare.com",
-  "updated_at": "20.12.2026 08:59:08",
-  "operation_id": "cloud_8725a9d0807e",
+  "cloud_url": "https://judge-interpretation-giant-chair.trycloudflare.com",
+  "url": "https://judge-interpretation-giant-chair.trycloudflare.com",
+  "updated_at": "20.12.2026 09:09:27",
+  "operation_id": "cloud_56735549ae53",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
