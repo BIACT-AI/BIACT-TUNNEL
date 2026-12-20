@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://terrace-marshall-sail-betting.trycloudflare.com",
-  "url": "https://terrace-marshall-sail-betting.trycloudflare.com",
-  "updated_at": "20.12.2026 10:52:38",
-  "operation_id": "cloud_5238594398c1",
+  "cloud_url": "https://menu-motorcycles-legislation-newton.trycloudflare.com",
+  "url": "https://menu-motorcycles-legislation-newton.trycloudflare.com",
+  "updated_at": "20.12.2026 11:03:01",
+  "operation_id": "cloud_05ae32618983",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
