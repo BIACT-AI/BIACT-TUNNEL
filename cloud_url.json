@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://judge-interpretation-giant-chair.trycloudflare.com",
-  "url": "https://judge-interpretation-giant-chair.trycloudflare.com",
-  "updated_at": "20.12.2026 09:09:27",
-  "operation_id": "cloud_56735549ae53",
+  "cloud_url": "https://terrace-marshall-sail-betting.trycloudflare.com",
+  "url": "https://terrace-marshall-sail-betting.trycloudflare.com",
+  "updated_at": "20.12.2026 10:52:38",
+  "operation_id": "cloud_5238594398c1",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
