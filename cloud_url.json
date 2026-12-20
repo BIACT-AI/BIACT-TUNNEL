@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://perhaps-endangered-zero-columbus.trycloudflare.com",
-  "url": "https://perhaps-endangered-zero-columbus.trycloudflare.com",
-  "updated_at": "19.12.2026 17:38:47",
-  "operation_id": "cloud_9651d4d8184c",
+  "cloud_url": "https://cottages-agents-where-palace.trycloudflare.com",
+  "url": "https://cottages-agents-where-palace.trycloudflare.com",
+  "updated_at": "20.12.2026 08:59:08",
+  "operation_id": "cloud_8725a9d0807e",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
