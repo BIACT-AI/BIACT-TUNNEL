@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://browsers-drill-walked-res.trycloudflare.com",
-  "url": "https://browsers-drill-walked-res.trycloudflare.com",
-  "updated_at": "20.12.2026 13:27:36",
-  "operation_id": "cloud_89da246e2eac",
+  "cloud_url": "https://phoenix-watts-vintage-courts.trycloudflare.com",
+  "url": "https://phoenix-watts-vintage-courts.trycloudflare.com",
+  "updated_at": "22.12.2026 13:35:31",
+  "operation_id": "cloud_9b25b513d5b2",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
