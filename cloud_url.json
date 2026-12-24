@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://need-persistent-allen-webshots.trycloudflare.com",
-  "url": "https://need-persistent-allen-webshots.trycloudflare.com",
-  "updated_at": "24.12.2026 15:27:23",
-  "operation_id": "cloud_587929a6ab38",
+  "cloud_url": "https://amp-griffin-vision-mpeg.trycloudflare.com",
+  "url": "https://amp-griffin-vision-mpeg.trycloudflare.com",
+  "updated_at": "24.12.2026 19:26:41",
+  "operation_id": "cloud_4d72ad105e0c",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
