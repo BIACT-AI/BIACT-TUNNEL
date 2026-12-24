@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://formatting-vhs-operator-deals.trycloudflare.com",
-  "url": "https://formatting-vhs-operator-deals.trycloudflare.com",
-  "updated_at": "24.12.2026 14:54:07",
-  "operation_id": "cloud_35f89264c5ef",
+  "cloud_url": "https://island-thereby-shaw-burton.trycloudflare.com",
+  "url": "https://island-thereby-shaw-burton.trycloudflare.com",
+  "updated_at": "24.12.2026 15:17:36",
+  "operation_id": "cloud_27aa7df57147",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
