@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://penny-organic-joseph-cole.trycloudflare.com",
-  "url": "https://penny-organic-joseph-cole.trycloudflare.com",
-  "updated_at": "26.12.2026 19:09:15",
-  "operation_id": "cloud_9f8fec258fc7",
+  "cloud_url": "https://condos-duties-takes-bookstore.trycloudflare.com",
+  "url": "https://condos-duties-takes-bookstore.trycloudflare.com",
+  "updated_at": "27.12.2026 11:57:19",
+  "operation_id": "cloud_bfcdb5a69387",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
