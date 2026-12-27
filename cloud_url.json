@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://became-tries-democracy-titanium.trycloudflare.com",
-  "url": "https://became-tries-democracy-titanium.trycloudflare.com",
-  "updated_at": "27.12.2026 17:32:23",
-  "operation_id": "cloud_59255bf5a4ef",
+  "cloud_url": "https://wing-monitors-finding-adapters.trycloudflare.com",
+  "url": "https://wing-monitors-finding-adapters.trycloudflare.com",
+  "updated_at": "27.12.2026 17:56:25",
+  "operation_id": "cloud_b81c4e366f4b",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
