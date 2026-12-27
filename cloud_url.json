@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://loving-hanging-built-position.trycloudflare.com",
-  "url": "https://loving-hanging-built-position.trycloudflare.com",
-  "updated_at": "27.12.2026 16:13:13",
-  "operation_id": "cloud_05fc26374291",
+  "cloud_url": "https://dpi-worth-functions-lafayette.trycloudflare.com",
+  "url": "https://dpi-worth-functions-lafayette.trycloudflare.com",
+  "updated_at": "27.12.2026 17:09:50",
+  "operation_id": "cloud_ca5e96e16af7",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
