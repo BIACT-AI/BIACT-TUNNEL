@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://westminster-champion-signatures-providing.trycloudflare.com",
-  "url": "https://westminster-champion-signatures-providing.trycloudflare.com",
-  "updated_at": "28.12.2026 06:31:46",
-  "operation_id": "cloud_b34747e6d73d",
+  "cloud_url": "https://detective-front-lawrence-rover.z1.trycloudflare.com",
+  "url": "https://detective-front-lawrence-rover.z1.trycloudflare.com",
+  "updated_at": "29.12.2026 00:36:55",
+  "operation_id": "cloud_48b1dd4f85ad",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
