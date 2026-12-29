@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://detective-front-lawrence-rover.z1.trycloudflare.com",
-  "url": "https://detective-front-lawrence-rover.z1.trycloudflare.com",
-  "updated_at": "29.12.2026 00:36:55",
-  "operation_id": "cloud_48b1dd4f85ad",
+  "cloud_url": "https://utilities-deutsche-blond-cheque.trycloudflare.com",
+  "url": "https://utilities-deutsche-blond-cheque.trycloudflare.com",
+  "updated_at": "29.12.2026 13:49:35",
+  "operation_id": "cloud_d44c18d4f4c7",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
