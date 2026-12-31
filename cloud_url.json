@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://dna-rep-precious-considers.z1.trycloudflare.com",
-  "url": "https://dna-rep-precious-considers.z1.trycloudflare.com",
-  "updated_at": "29.12.2026 18:29:13",
-  "operation_id": "cloud_1d8d2591f995",
+  "cloud_url": "https://circuits-isp-tend-shareware.trycloudflare.com",
+  "url": "https://circuits-isp-tend-shareware.trycloudflare.com",
+  "updated_at": "31.12.2026 03:52:02",
+  "operation_id": "cloud_8d0b3bd02240",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
