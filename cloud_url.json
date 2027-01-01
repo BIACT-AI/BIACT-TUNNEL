@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "cloud_url": "https://son-thats-liquid-worlds.trycloudflare.com",
-  "url": "https://son-thats-liquid-worlds.trycloudflare.com",
-  "updated_at": "01.01.2027 02:48:08",
-  "operation_id": "cloud_7d4eb7608ad8",
+  "cloud_url": "https://watershed-herbal-headset-hence.trycloudflare.com",
+  "url": "https://watershed-herbal-headset-hence.trycloudflare.com",
+  "updated_at": "01.01.2027 10:50:30",
+  "operation_id": "cloud_62651ffe20ea",
   "source": "BIACT Cloud Stable + DNS Public V7",
   "target": "http://127.0.0.1:8001",
   "tunnel_engine": "BIACT EXTREME 2 — Cloud Stable + DNS Public V7"
